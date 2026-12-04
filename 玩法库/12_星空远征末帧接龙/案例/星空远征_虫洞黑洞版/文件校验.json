@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "file": "preview.gif",
+      "bytes": 15850268,
+      "sha256": "b821c7525fb30f06a0b72d90ef7cc0610eda8191b7bf39b8bf2c78107096ea13",
+      "identical_to_local_master": true
+    },
+    {
+      "file": "star-voyage-still.png",
+      "bytes": 1171595,
+      "sha256": "fb4cf2e1c1b16ae48696cc7fba83a6c0ba5df55e4b52df86476fb799971194b9",
+      "identical_to_local_master": true
+    }
+  ],
+  "gif": {
+    "size": [
+      640,
+      360
+    ],
+    "frames": 180,
+    "duration_ms": 60000,
+    "loop": 0
+  },
+  "mp4_uploaded": false,
+  "note": "成片 MP4 暂未上传；本地成片实测 1280x720/24fps/1440帧/60.000s/AAC 纯环境声"
+}
